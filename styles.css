@@ -28,9 +28,7 @@ button {
 }
 
 .square-div {
-    border: 1px solid black;
-    background-color: white;
-    height: 20px;
+    border: 1px solid gainsboro;
     width: calc(min(90vh,100vw) /  var(--size));
     height: calc(min(90vh,100vw) /  var(--size));
 }

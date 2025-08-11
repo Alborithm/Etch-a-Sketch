@@ -11,7 +11,7 @@ function createGrid(size) {
     squareDiv.className = "square-div";
     
     // on hover event
-    squareDiv.addEventListener("mouseover", () => squareDiv.className += " hovered");
+    squareDiv.addEventListener("mouseover", (e) => setColor(e));
 
     document.documentElement.style.setProperty("--size", size);
     
@@ -39,4 +39,15 @@ function popupOpen() {
 
     deleteGrid();
     createGrid(size);
+}
+
+function createRandomColor() {
+  let red = Math.floor(Math.random() * 256);
+  let blue = Math.floor(Math.random() * 256);
+  let green = Math.floor(Math.random() * 256);
+  return `rgb(${red}, ${blue}, ${green})`;
+}
+
+function setColor(e) {
+  e.target.style.backgroundColor = createRandomColor();
 }
