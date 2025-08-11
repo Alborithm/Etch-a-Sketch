@@ -7,6 +7,9 @@ function add16by16() {
     const squareDiv = document.createElement("div");
     squareDiv.className = "square-div";
     
+    // on hover
+    squareDiv.addEventListener("mouseover", () => squareDiv.className += " hovered");
+    
     container.appendChild(squareDiv);
   }
 }

@@ -18,6 +18,8 @@
     height: 20px;
     width: calc( min(100vh,100vw) /  16);
     height: calc( min(100vh,100vw) /  16);
-    /* flex-wrap: wrap; */
-    /* flex-grow: 1; */
+}
+
+.hovered {
+    background-color: gray;
 }
